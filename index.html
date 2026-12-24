@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ZYNEX CRACKER</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Login Screen -->
+    <div id="login-screen" class="screen active">
+        <div class="logo-box">
+            <h1>ZYNEX</h1>
+            <p>v5.0 REAL API</p>
+        </div>
+        <div class="input-group">
+            <label>1XBET ID / EMAIL</label>
+            <input type="text" id="user-id" placeholder="Enter 1xbet ID">
+        </div>
+        <div class="input-group">
+            <label>PASSWORD</label>
+            <input type="password" id="pass-code" placeholder="••••••••">
+        </div>
+        <button onclick="attemptLogin()">CONNECT TO NODE</button>
+        <div id="login-msg"></div>
+    </div>
+
+    <!-- Main App Screen -->
+    <div id="app-screen" class="screen">
+        <header>
+            <h1>ZYNEX <span class="highlight">LIVE</span></h1>
+            <div id="status-bar">
+                <span class="dot"></span> SYNCED WITH 1XBET
+            </div>
+        </header>
+
+        <div class="display-box">
+            <div class="multiplier-display" id="result">--.--×</div>
+            <div class="sub-text" id="prediction-text">WAITING FOR ROUND...</div>
+        </div>
+
+        <button id="hack-btn" onclick="startHack()">INITIATE PREDICTION</button>
+        
+        <div class="console-log" id="console-log">
+            > System Initialized...<br>
+            > Waiting for input...
+        </div>
+        
+        <footer>
+            <p>Powered by ZYNEX AI | REAL DATA</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
